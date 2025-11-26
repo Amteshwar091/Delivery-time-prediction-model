@@ -4,7 +4,7 @@ import numpy as np
 import plotly.express as px
 import joblib
 
-data = pd.read_csv("/content/drive/MyDrive/FoodDelivery.csv", encoding='latin1')
+data = pd.read_csv("FoodDelivery.csv", encoding='latin1')
 print(data.head())
 
 data.info()
